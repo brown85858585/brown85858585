@@ -1,16 +1,15 @@
-## Hi there 👋
+### Привет, я brown85858585 👋
 
-<!--
-**brown85858585/brown85858585** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎨 2D-иллюстратор: персонажи, скетчи, графические работы
+- 💻 C# и Unity — делаю игры и интерактивные проекты
+- 🧩 Вёрстка: HTML, CSS, SCSS, Bootstrap
+- 🖌️ Портфолио: [Behance](ССЫЛКА) · [ArtStation](ССЫЛКА)
 
-Here are some ideas to get you started:
+### Проекты, на которые стоит взглянуть
+- [ScanCodeScopeFolder](ССЫЛКА) — короткое описание, что делает проект
+- Ludum Dare — игра с октябрьского джема (пополняется)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Сейчас
+- Довожу до ума README у главных проектов
+- Верстаю странички и собираю их в портфель
+
