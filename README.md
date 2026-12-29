@@ -3,7 +3,7 @@
 - 🎨 2D-иллюстратор: персонажи, скетчи, графические работы
 - 💻 C# и Unity — делаю игры и интерактивные проекты
 - 🧩 Вёрстка: HTML, CSS, SCSS, Bootstrap
-- 🖌️ Портфолио: [Behance]((https://brown85858585.artstation.com/)) · [ArtStation](ССЫЛКА)
+- 🖌️ Портфолио: [Behance](https://brown85858585.artstation.com/) · [ArtStation](ССЫЛКА)
 
 ### Проекты, на которые стоит взглянуть
 - [ScanCodeScopeFolder](ССЫЛКА) — короткое описание, что делает проект
